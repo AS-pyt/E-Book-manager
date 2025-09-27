@@ -20,4 +20,4 @@ This project is designed for beginners who want to practice Python + SQLite and 
 
 - Python 3
 - SQLite3 (built-in with Python, no extra installation needed)
-- Tkinter (for GUI, optional if you made the GUI version)
+- Tkinter
