@@ -19,5 +19,5 @@ This project is designed for beginners who want to practice Python + SQLite and 
 # 🛠️ Tech Stack
 
 - Python 3
-- SQLite3 (built-in with Python)
+- SQLite3
 - Tkinter
